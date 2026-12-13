@@ -1,0 +1,16 @@
+# Hand-written baseline profile (wildcards are expanded by AGP's profgen). Covers the cold-start path:
+# Application/Activity creation, DI container, Compose screens, ViewModels, Room/DataStore and the player facade.
+# Regenerate with a Macrobenchmark BaselineProfileRule on a device for measured, exact rules.
+HSPLcom/blacktube/app/BlackTubeApp;->**(**)**
+HSPLcom/blacktube/app/AppContainer;->**(**)**
+HSPLcom/blacktube/app/MainActivity;->**(**)**
+HSPLcom/blacktube/app/MainActivityKt;->**(**)**
+HSPLcom/blacktube/app/ComposableSingletons$MainActivityKt**;->**(**)**
+HSPLcom/blacktube/app/ui/**;->**(**)**
+HSPLcom/blacktube/app/data/**;->**(**)**
+HSPLcom/blacktube/app/player/PlayerController**;->**(**)**
+HSPLcom/blacktube/app/player/MediaItemsKt;->**(**)**
+HSPLcom/blacktube/app/download/DownloadScheduler**;->**(**)**
+HSPLcom/blacktube/app/download/DownloadJobs**;->**(**)**
+HSPLcom/blacktube/app/download/DownloadStorage**;->**(**)**
+Lcom/blacktube/app/**;

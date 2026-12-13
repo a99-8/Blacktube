@@ -1,0 +1,38 @@
+<!-- Saved/trimmed www.youtube.com watch page markup while a video ad is playing. -->
+<html><body>
+<ytd-app data-expect="content">
+  <ytd-watch-flexy data-expect="content">
+    <div id="player-ads" data-expect="ad"><ytd-player-legacy-desktop-watch-ads-renderer data-expect="ad"></ytd-player-legacy-desktop-watch-ads-renderer></div>
+    <div id="player" data-expect="content">
+      <div id="movie_player" class="html5-video-player ad-showing ad-interrupting" data-expect="content">
+        <div class="html5-video-container" data-expect="content"><video class="html5-main-video" data-expect="content"></video></div>
+        <div class="video-ads ytp-ad-module" data-expect="ad">
+          <div class="ytp-ad-player-overlay-layout" data-expect="ad"><div class="ytp-ad-text-overlay" data-expect="ad"></div></div>
+          <div class="ytp-ad-overlay-container" data-expect="ad"><div class="ytp-ad-image-overlay" data-expect="ad"></div></div>
+        </div>
+        <div class="ytp-chrome-bottom" data-expect="content">
+          <button class="ytp-play-button" data-expect="content"></button>
+          <div class="ytp-progress-bar" data-expect="content"></div>
+          <button class="ytp-settings-button" data-expect="content"></button>
+        </div>
+      </div>
+    </div>
+    <div id="below" data-expect="content">
+      <ytd-watch-metadata data-expect="content"><h1 class="title">Video title</h1></ytd-watch-metadata>
+      <ytd-comments id="comments" data-expect="content"></ytd-comments>
+    </div>
+    <div id="secondary" data-expect="content">
+      <ytd-watch-next-secondary-results-renderer data-expect="content">
+        <ytd-ad-slot-renderer data-expect="ad"></ytd-ad-slot-renderer>
+        <ytd-compact-video-renderer data-expect="content"><a>Related video</a></ytd-compact-video-renderer>
+      </ytd-watch-next-secondary-results-renderer>
+    </div>
+    <div id="panels" data-expect="content">
+      <ytd-engagement-panel-section-list-renderer target-id="engagement-panel-ads" data-expect="ad"></ytd-engagement-panel-section-list-renderer>
+      <ytd-engagement-panel-section-list-renderer target-id="engagement-panel-comments-section" data-expect="content"></ytd-engagement-panel-section-list-renderer>
+    </div>
+  </ytd-watch-flexy>
+  <tp-yt-paper-dialog data-expect="ad"><ytd-enforcement-message-view-model data-expect="ad"></ytd-enforcement-message-view-model></tp-yt-paper-dialog>
+  <tp-yt-paper-dialog data-expect="content"><div class="share-dialog">Share</div></tp-yt-paper-dialog>
+</ytd-app>
+</body></html>

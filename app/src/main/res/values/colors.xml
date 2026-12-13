@@ -1,0 +1,6 @@
+<resources>
+    <color name="ic_launcher_background">#FFFFFF</color>
+    <color name="widget_bg">#F2FFFFFF</color>
+    <color name="widget_text">#111111</color>
+    <color name="widget_text_secondary">#99111111</color>
+</resources>

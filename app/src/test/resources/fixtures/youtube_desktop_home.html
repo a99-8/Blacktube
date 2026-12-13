@@ -1,0 +1,32 @@
+<!-- Saved/trimmed www.youtube.com home feed markup. data-expect marks what the rules must hide ("ad") or leave alone ("content"). -->
+<html><body>
+<ytd-app data-expect="content">
+  <ytd-masthead data-expect="content"><div id="search" data-expect="content"><input id="search-input"></div></ytd-masthead>
+  <div id="page-manager" data-expect="content">
+    <ytd-browse>
+      <ytd-two-column-browse-results-renderer data-expect="content">
+        <ytd-rich-grid-renderer data-expect="content">
+          <div id="masthead-ad" data-expect="ad">
+            <ytd-video-masthead-ad-advertiser-info-renderer data-expect="ad"></ytd-video-masthead-ad-advertiser-info-renderer>
+          </div>
+          <div id="contents">
+            <ytd-rich-item-renderer data-expect="content">
+              <div id="content"><ytd-rich-grid-media data-expect="content"><a id="video-title-link">A normal video</a></ytd-rich-grid-media></div>
+            </ytd-rich-item-renderer>
+            <ytd-rich-item-renderer data-expect="ad">
+              <div id="content"><ytd-ad-slot-renderer data-expect="ad"><ytd-in-feed-ad-layout-renderer data-expect="ad"></ytd-in-feed-ad-layout-renderer></ytd-ad-slot-renderer></div>
+            </ytd-rich-item-renderer>
+            <ytd-rich-section-renderer data-expect="ad"><ytd-statement-banner-renderer data-expect="ad"></ytd-statement-banner-renderer></ytd-rich-section-renderer>
+            <ytd-rich-section-renderer data-expect="content"><div id="shelf"><ytd-rich-shelf-renderer data-expect="content">Shorts shelf</ytd-rich-shelf-renderer></div></ytd-rich-section-renderer>
+            <ytd-rich-item-renderer data-expect="content">
+              <div id="content"><ytd-rich-grid-media data-expect="content"><a id="video-title-link">Another normal video</a></ytd-rich-grid-media></div>
+            </ytd-rich-item-renderer>
+          </div>
+        </ytd-rich-grid-renderer>
+      </ytd-two-column-browse-results-renderer>
+    </ytd-browse>
+  </div>
+  <ytd-mealbar-promo-renderer data-expect="ad"></ytd-mealbar-promo-renderer>
+  <ytd-banner-promo-renderer data-expect="ad"></ytd-banner-promo-renderer>
+</ytd-app>
+</body></html>

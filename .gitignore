@@ -1,0 +1,11 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+YoutubeAdblock-main
+*.keystore
+/captures
+.DS_Store
+youtube
